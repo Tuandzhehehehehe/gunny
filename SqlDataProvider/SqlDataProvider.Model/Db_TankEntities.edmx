@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="Db_TankModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="FistPayShopAward">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="TemplateID" Type="int" Nullable="false" />
+          <Property Name="Count" Type="int" Nullable="false" />
+          <Property Name="ValidDate" Type="int" Nullable="false" />
+          <Property Name="Type" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="FistPayShopTemp">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="TemplateId" Type="int" Nullable="false" />
+          <Property Name="MstType" Type="int" Nullable="false" />
+          <Property Name="SonType" Type="int" Nullable="false" />
+          <Property Name="ItemTempId" Type="int" Nullable="false" />
+          <Property Name="ItemTempCount" Type="int" Nullable="false" />
+          <Property Name="RefershRandom" Type="int" Nullable="false" />
+          <Property Name="LimitBuyCount" Type="int" Nullable="false" />
+          <Property Name="NeedGoldBeans" Type="int" Nullable="false" />
+          <Property Name="ValidityDay" Type="int" Nullable="false" />
+          <Property Name="SelledCount" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityContainer Name="Db_TankModelStoreContainer">
+          <EntitySet Name="FistPayShopAward" EntityType="Self.FistPayShopAward" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="FistPayShopTemp" EntityType="Self.FistPayShopTemp" Schema="dbo" store:Type="Tables" />
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="Db_TankModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="FistPayShopAward">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="TemplateID" Type="Int32" Nullable="false" />
+          <Property Name="Count" Type="Int32" Nullable="false" />
+          <Property Name="ValidDate" Type="Int32" Nullable="false" />
+          <Property Name="Type" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityType Name="FistPayShopTemp">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="TemplateId" Type="Int32" Nullable="false" />
+          <Property Name="MstType" Type="Int32" Nullable="false" />
+          <Property Name="SonType" Type="Int32" Nullable="false" />
+          <Property Name="ItemTempId" Type="Int32" Nullable="false" />
+          <Property Name="ItemTempCount" Type="Int32" Nullable="false" />
+          <Property Name="RefershRandom" Type="Int32" Nullable="false" />
+          <Property Name="LimitBuyCount" Type="Int32" Nullable="false" />
+          <Property Name="NeedGoldBeans" Type="Int32" Nullable="false" />
+          <Property Name="ValidityDay" Type="Int32" Nullable="false" />
+          <Property Name="SelledCount" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityContainer Name="Db_TankEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="FistPayShopAwards" EntityType="Self.FistPayShopAward" />
+          <EntitySet Name="FistPayShopTemps" EntityType="Self.FistPayShopTemp" />
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="Db_TankModelStoreContainer" CdmEntityContainer="Db_TankEntities">
+          <EntitySetMapping Name="FistPayShopAwards">
+            <EntityTypeMapping TypeName="Db_TankModel.FistPayShopAward">
+              <MappingFragment StoreEntitySet="FistPayShopAward">
+                <ScalarProperty Name="ID" ColumnName="ID" />
+                <ScalarProperty Name="TemplateID" ColumnName="TemplateID" />
+                <ScalarProperty Name="Count" ColumnName="Count" />
+                <ScalarProperty Name="ValidDate" ColumnName="ValidDate" />
+                <ScalarProperty Name="Type" ColumnName="Type" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="FistPayShopTemps">
+            <EntityTypeMapping TypeName="Db_TankModel.FistPayShopTemp">
+              <MappingFragment StoreEntitySet="FistPayShopTemp">
+                <ScalarProperty Name="ID" ColumnName="ID" />
+                <ScalarProperty Name="TemplateId" ColumnName="TemplateId" />
+                <ScalarProperty Name="MstType" ColumnName="MstType" />
+                <ScalarProperty Name="SonType" ColumnName="SonType" />
+                <ScalarProperty Name="ItemTempId" ColumnName="ItemTempId" />
+                <ScalarProperty Name="ItemTempCount" ColumnName="ItemTempCount" />
+                <ScalarProperty Name="RefershRandom" ColumnName="RefershRandom" />
+                <ScalarProperty Name="LimitBuyCount" ColumnName="LimitBuyCount" />
+                <ScalarProperty Name="NeedGoldBeans" ColumnName="NeedGoldBeans" />
+                <ScalarProperty Name="ValidityDay" ColumnName="ValidityDay" />
+                <ScalarProperty Name="SelledCount" ColumnName="SelledCount" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

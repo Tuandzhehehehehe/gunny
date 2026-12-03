@@ -1,0 +1,51 @@
+<Result value="true" message="Success!">
+  <Item TemplateId="1001" MstType="1" SonType="1" ItemTempId="1120638" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="3" ValidityDay="0" />
+  <Item TemplateId="1002" MstType="1" SonType="1" ItemTempId="1120645" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="3" ValidityDay="0" />
+  <Item TemplateId="1003" MstType="1" SonType="1" ItemTempId="1120646" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="3" ValidityDay="0" />
+  <Item TemplateId="1004" MstType="1" SonType="1" ItemTempId="1120647" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="3" ValidityDay="0" />
+  <Item TemplateId="1005" MstType="1" SonType="1" ItemTempId="1120648" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="3" ValidityDay="0" />
+  <Item TemplateId="1006" MstType="1" SonType="1" ItemTempId="1120649" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="3" ValidityDay="0" />
+  <Item TemplateId="1007" MstType="1" SonType="1" ItemTempId="1122906" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="3" ValidityDay="0" />
+  <Item TemplateId="1008" MstType="1" SonType="1" ItemTempId="1122907" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="3" ValidityDay="0" />
+  <Item TemplateId="1009" MstType="1" SonType="2" ItemTempId="46001" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="1010" MstType="1" SonType="2" ItemTempId="46002" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="2001" MstType="1" SonType="2" ItemTempId="46006" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="2002" MstType="1" SonType="2" ItemTempId="46007" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="2003" MstType="1" SonType="2" ItemTempId="46008" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="2004" MstType="1" SonType="2" ItemTempId="46009" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="2005" MstType="1" SonType="2" ItemTempId="46010" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="2006" MstType="1" SonType="2" ItemTempId="46011" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="2007" MstType="1" SonType="2" ItemTempId="46012" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="2008" MstType="1" SonType="3" ItemTempId="46013" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="100" ValidityDay="0" />
+  <Item TemplateId="2009" MstType="1" SonType="3" ItemTempId="11166" ItemTempCount="2" RefershRandom="1000" LimitBuyCount="2000" NeedGoldBeans="1" ValidityDay="0" />
+  <Item TemplateId="2010" MstType="1" SonType="3" ItemTempId="100100" ItemTempCount="2" RefershRandom="1000" LimitBuyCount="2000" NeedGoldBeans="1" ValidityDay="0" />
+  <Item TemplateId="2011" MstType="1" SonType="3" ItemTempId="12214" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="2000" NeedGoldBeans="1" ValidityDay="0" />
+  <Item TemplateId="2012" MstType="1" SonType="3" ItemTempId="12264" ItemTempCount="2" RefershRandom="1000" LimitBuyCount="2000" NeedGoldBeans="1" ValidityDay="0" />
+  <Item TemplateId="2013" MstType="1" SonType="3" ItemTempId="11150" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="50" NeedGoldBeans="30" ValidityDay="0" />
+  <Item TemplateId="2014" MstType="1" SonType="3" ItemTempId="11173" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="10" ValidityDay="0" />
+  <Item TemplateId="2015" MstType="1" SonType="4" ItemTempId="311425" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="3" NeedGoldBeans="1000" ValidityDay="0" />
+  <Item TemplateId="2016" MstType="1" SonType="4" ItemTempId="11906" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="30" ValidityDay="0" />
+  <Item TemplateId="2017" MstType="1" SonType="4" ItemTempId="11186" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="30" NeedGoldBeans="5" ValidityDay="0" />
+  <Item TemplateId="2018" MstType="1" SonType="4" ItemTempId="811524" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="5" NeedGoldBeans="1000" ValidityDay="0" />
+  <Item TemplateId="2019" MstType="1" SonType="4" ItemTempId="11150" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="30" ValidityDay="0" />
+  <Item TemplateId="2021" MstType="1" SonType="4" ItemTempId="11262" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="100" NeedGoldBeans="300" ValidityDay="0" />
+  <Item TemplateId="2022" MstType="1" SonType="4" ItemTempId="11024" ItemTempCount="1" RefershRandom="1000" LimitBuyCount="9999" NeedGoldBeans="30" ValidityDay="0" />
+  <Reward Type="1" TemplateID="-4300" Count="100" ValidDate="0" />
+  <Reward Type="2" TemplateID="-4300" Count="300" ValidDate="0" />
+  <Reward Type="3" TemplateID="-4300" Count="500" ValidDate="0" />
+  <Reward Type="3" TemplateID="7053" Count="1" ValidDate="0" />
+  <Reward Type="2" TemplateID="11150" Count="50" ValidDate="0" />
+  <Reward Type="1" TemplateID="11150" Count="30" ValidDate="0" />
+  <Reward Type="3" TemplateID="11188" Count="50" ValidDate="0" />
+  <Reward Type="1" TemplateID="11906" Count="2" ValidDate="0" />
+  <Reward Type="1" TemplateID="11917" Count="30" ValidDate="0" />
+  <Reward Type="3" TemplateID="14045" Count="1" ValidDate="0" />
+  <Reward Type="2" TemplateID="17021" Count="1" ValidDate="0" />
+  <Reward Type="2" TemplateID="46014" Count="1" ValidDate="0" />
+  <Reward Type="3" TemplateID="50202" Count="1" ValidDate="0" />
+  <Reward Type="3" TemplateID="200537" Count="1" ValidDate="0" />
+  <Reward Type="1" TemplateID="311400" Count="3" ValidDate="0" />
+  <Reward Type="2" TemplateID="313311" Count="1" ValidDate="0" />
+  <Reward Type="2" TemplateID="313499" Count="2" ValidDate="0" />
+  <Reward Type="1" TemplateID="334103" Count="30" ValidDate="0" />
+</Result>

@@ -1,0 +1,51 @@
+# Visual Studio / .NET temporary & user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+*.bak
+*_bak
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Build intermediates (obj folders & library-only bin outputs)
+**/obj/
+Game.Base/bin/
+SqlDataProvider/bin/
+Bussiness/bin/
+Game.Logic/bin/
+Game.Server/bin/
+Center.Server/bin/
+Fighting.Server/bin/
+Road.Flash/bin/
+Tank.Flash/bin/
+GunnyLauncher/bin/Debug/
+
+# NuGet packages (restore via Visual Studio / NuGet if rebuilding)
+packages/
+
+# Runtime logs & generated records
+**/logs/
+**/RecordLog/
+logs_*.txt
+**/BanLog.txt
+**/MuteLog.txt
+*.log
+*.log.*
+
+# Large NuGet XML documentation files inside service bin/Debug
+**/bin/Debug/EntityFramework.xml
+**/bin/Debug/EntityFramework.SqlServer.xml
+**/bin/Debug/log4net.xml
+**/bin/Debug/MoreLinq.xml
+**/bin/Debug/Newtonsoft.Json.xml
+**/bin/Debug/protobuf-net.xml
+**/bin/Debug/System.Reactive.xml
+**/bin/Debug/System.Reactive.Windows.Forms.xml
+**/bin/Debug/System.Diagnostics.DiagnosticSource.xml
+**/bin/Debug/System.Runtime.CompilerServices.Unsafe.xml
+**/bin/Debug/System.Threading.Tasks.Extensions.xml

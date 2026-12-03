@@ -1,0 +1,481 @@
+{
+  "UsersData": {
+    "DN14": [
+      {
+        "UserID": 2826,
+        "UserName": "tuandz",
+        "NickName": "chaenayun",
+        "VipLevel": 5,
+        "GiftsReceivedList": [
+          {
+            "giftID": "DN14-1",
+            "times": 0,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-25T00:05:28.8956653+07:00",
+            "TotalCount": 1
+          }
+        ],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 1
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 0
+          },
+          "2": {
+            "StatusID": 2,
+            "StatusValue": 0
+          },
+          "3": {
+            "StatusID": 3,
+            "StatusValue": 0
+          },
+          "4": {
+            "StatusID": 4,
+            "StatusValue": 0
+          },
+          "5": {
+            "StatusID": 5,
+            "StatusValue": 0
+          },
+          "6": {
+            "StatusID": 6,
+            "StatusValue": 0
+          },
+          "7": {
+            "StatusID": 7,
+            "StatusValue": 0
+          },
+          "8": {
+            "StatusID": 8,
+            "StatusValue": 0
+          },
+          "9": {
+            "StatusID": 9,
+            "StatusValue": 0
+          },
+          "10": {
+            "StatusID": 10,
+            "StatusValue": 0
+          },
+          "11": {
+            "StatusID": 11,
+            "StatusValue": 0
+          },
+          "12": {
+            "StatusID": 12,
+            "StatusValue": 0
+          },
+          "13": {
+            "StatusID": 13,
+            "StatusValue": 0
+          },
+          "14": {
+            "StatusID": 14,
+            "StatusValue": 0
+          },
+          "15": {
+            "StatusID": 15,
+            "StatusValue": 0
+          },
+          "16": {
+            "StatusID": 16,
+            "StatusValue": 0
+          },
+          "17": {
+            "StatusID": 17,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2718,
+        "UserName": "duyquapro123vn",
+        "NickName": "ღ→DuYღৎAitamA™",
+        "VipLevel": 12,
+        "GiftsReceivedList": [
+          {
+            "giftID": "DN14-1",
+            "times": 0,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-25T14:08:03.437335+07:00",
+            "TotalCount": 1
+          }
+        ],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 1
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 0
+          },
+          "2": {
+            "StatusID": 2,
+            "StatusValue": 0
+          },
+          "3": {
+            "StatusID": 3,
+            "StatusValue": 0
+          },
+          "4": {
+            "StatusID": 4,
+            "StatusValue": 0
+          },
+          "5": {
+            "StatusID": 5,
+            "StatusValue": 0
+          },
+          "6": {
+            "StatusID": 6,
+            "StatusValue": 0
+          },
+          "7": {
+            "StatusID": 7,
+            "StatusValue": 0
+          },
+          "8": {
+            "StatusID": 8,
+            "StatusValue": 0
+          },
+          "9": {
+            "StatusID": 9,
+            "StatusValue": 0
+          },
+          "10": {
+            "StatusID": 10,
+            "StatusValue": 0
+          },
+          "11": {
+            "StatusID": 11,
+            "StatusValue": 0
+          },
+          "12": {
+            "StatusID": 12,
+            "StatusValue": 0
+          },
+          "13": {
+            "StatusID": 13,
+            "StatusValue": 0
+          },
+          "14": {
+            "StatusID": 14,
+            "StatusValue": 0
+          },
+          "15": {
+            "StatusID": 15,
+            "StatusValue": 0
+          },
+          "16": {
+            "StatusID": 16,
+            "StatusValue": 0
+          },
+          "17": {
+            "StatusID": 17,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2543,
+        "UserName": "thienan2022",
+        "NickName": "Tôm",
+        "VipLevel": 11,
+        "GiftsReceivedList": [
+          {
+            "giftID": "DN14-1",
+            "times": 0,
+            "allGiftGetTimes": 0,
+            "lastTimeGet": "2026-11-25T19:35:24.5795613+07:00",
+            "TotalCount": 1
+          }
+        ],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 1
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 0
+          },
+          "2": {
+            "StatusID": 2,
+            "StatusValue": 0
+          },
+          "3": {
+            "StatusID": 3,
+            "StatusValue": 0
+          },
+          "4": {
+            "StatusID": 4,
+            "StatusValue": 0
+          },
+          "5": {
+            "StatusID": 5,
+            "StatusValue": 0
+          },
+          "6": {
+            "StatusID": 6,
+            "StatusValue": 0
+          },
+          "7": {
+            "StatusID": 7,
+            "StatusValue": 0
+          },
+          "8": {
+            "StatusID": 8,
+            "StatusValue": 0
+          },
+          "9": {
+            "StatusID": 9,
+            "StatusValue": 0
+          },
+          "10": {
+            "StatusID": 10,
+            "StatusValue": 0
+          },
+          "11": {
+            "StatusID": 11,
+            "StatusValue": 0
+          },
+          "12": {
+            "StatusID": 12,
+            "StatusValue": 0
+          },
+          "13": {
+            "StatusID": 13,
+            "StatusValue": 0
+          },
+          "14": {
+            "StatusID": 14,
+            "StatusValue": 0
+          },
+          "15": {
+            "StatusID": 15,
+            "StatusValue": 0
+          },
+          "16": {
+            "StatusID": 16,
+            "StatusValue": 0
+          },
+          "17": {
+            "StatusID": 17,
+            "StatusValue": 0
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "Toan-Dan-VIP": [
+      {
+        "UserID": 2826,
+        "UserName": "tuandz",
+        "NickName": "chaenayun",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 12
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 1
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2718,
+        "UserName": "duyquapro123vn",
+        "NickName": "ღ→DuYღৎAitamA™",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 12
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 3
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2543,
+        "UserName": "thienan2022",
+        "NickName": "Tôm",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 12
+          },
+          "1": {
+            "StatusID": 1,
+            "StatusValue": 3
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "TOP-Luc-Chien": [
+      {
+        "UserID": 2826,
+        "UserName": "tuandz",
+        "NickName": "chaenayun",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 10525
+      },
+      {
+        "UserID": 2718,
+        "UserName": "duyquapro123vn",
+        "NickName": "ღ→DuYღৎAitamA™",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 20081696
+      },
+      {
+        "UserID": 2543,
+        "UserName": "thienan2022",
+        "NickName": "Tôm",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 15770694
+      }
+    ],
+    "Vua-Luc-Chien": [
+      {
+        "UserID": 2826,
+        "UserName": "tuandz",
+        "NickName": "chaenayun",
+        "VipLevel": 5,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 10525
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2718,
+        "UserName": "duyquapro123vn",
+        "NickName": "ღ→DuYღৎAitamA™",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 20081696
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2543,
+        "UserName": "thienan2022",
+        "NickName": "Tôm",
+        "VipLevel": 11,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 15746953
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "Vua-Nap-Xu": [],
+    "Vua-Tang-Cap": [
+      {
+        "UserID": 2826,
+        "UserName": "tuandz",
+        "NickName": "chaenayun",
+        "VipLevel": 5,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 50
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2718,
+        "UserName": "duyquapro123vn",
+        "NickName": "ღ→DuYღৎAitamA™",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 51
+          }
+        },
+        "Value": 0
+      },
+      {
+        "UserID": 2543,
+        "UserName": "thienan2022",
+        "NickName": "Tôm",
+        "VipLevel": 11,
+        "GiftsReceivedList": [],
+        "StatusList": {
+          "0": {
+            "StatusID": 0,
+            "StatusValue": 51
+          }
+        },
+        "Value": 0
+      }
+    ],
+    "Vua-Tien-Hoa": [],
+    "Vua-Tieu-Xu": [
+      {
+        "UserID": 2826,
+        "UserName": "tuandz",
+        "NickName": "chaenayun",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 9250
+      },
+      {
+        "UserID": 2718,
+        "UserName": "duyquapro123vn",
+        "NickName": "ღ→DuYღৎAitamA™",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 911976
+      },
+      {
+        "UserID": 2543,
+        "UserName": "thienan2022",
+        "NickName": "Tôm",
+        "VipLevel": 12,
+        "GiftsReceivedList": [],
+        "StatusList": {},
+        "Value": 30000
+      }
+    ]
+  },
+  "ListActIDAwardsSended": []
+}
