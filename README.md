@@ -32,9 +32,11 @@ Source code đầy đủ của hệ thống **Gunny / DDTank Private Server** (c
 | **`GunnyLauncher_GuiBanBe.zip`** | Gói Launcher đã đóng gói sẵn (gồm `GunnyLauncher.exe`, `c___lib.dll`, `runtime.dll`, `winfl.ocx`) để gửi cho bạn bè giải nén và chơi ngay. |
 | **`LSJ/` & `packages/`** | Các thư viện DLL bên thứ ba (`Lsj.Util`, `MoreLinq`, `Costura.Fody`, `log4net`, `EntityFramework`, `Newtonsoft.Json`...). |
 
-### D. Script tiện ích ở thư mục gốc
-| File | Công dụng |
+### D. Database & Script tiện ích ở thư mục gốc
+| Thư mục / File | Công dụng |
 | :--- | :--- |
+| **`Database/`** | Chứa sẵn 3 file backup nén đầy đủ: `Db_Member.zip`, `Db_Tank.zip`, `Db_Tank41.zip` (đã unlock full chức năng, fix lỗi VIP 10+ và mật khẩu sẵn sàng). |
+| **`SetupNewPC.bat` & `SetupNewPC.ps1`** | **Script cài đặt tự động 1-click trên máy mới** (tự Restore 3 DB, tự cập nhật IP & SQL vào mọi file config, tự tạo IIS `/request`, tự phân quyền thư mục và mở Firewall). |
 | **`StartServer.bat`** | Khởi động lần lượt `PolicyServer843.exe` → `Center.Service.exe` → `Fighting.Service.exe` → `Road.Service.exe`. |
 | **`StopServer.bat`** | Tắt nhanh các tiến trình server Gunny. |
 | **`OpenFirewall80_81.bat`** | Mở Windows Firewall (Inbound TCP) cho 3 cổng `80`, `843`, `9200` (chạy bằng **Run as Administrator**). |
@@ -62,7 +64,50 @@ Source code đầy đủ của hệ thống **Gunny / DDTank Private Server** (c
 
 ---
 
-## 3. Hướng dẫn Set Up trên máy mới (từng bước)
+## 3. Hướng dẫn Set Up trên máy mới (Cách nhanh 3 phút — Khuyến nghị)
+
+Repo đã đóng gói sẵn **full source + binaries + 3 Database (`Database/*.zip`) + script cài đặt tự động (`SetupNewPC.bat`)**. Trên máy mới chỉ cần làm đúng 4 bước:
+
+### Bước 1: Cài 2 phần mềm nền tảng trên Windows 10/11
+1. **SQL Server Express** (2019 hoặc 2022, instance mặc định `.\SQLEXPRESS`):
+   - Trong lúc cài (hoặc chỉnh trong SSMS sau khi cài), bật chế độ **Mixed Mode (SQL Server and Windows Authentication)** và bật tài khoản **`sa`** (đặt mật khẩu, ví dụ `123123`).
+2. **Bật IIS + ASP.NET 4.8** có sẵn của Windows:
+   - Mở Start → tìm **`Turn Windows features on or off`** → tích chọn:
+     - `Internet Information Services` → `World Wide Web Services` → `Application Development Features` → tích **ASP.NET 4.8**, **.NET Extensibility 4.8**, **ISAPI Extensions**, **ISAPI Filters**.
+     - `Web Management Tools` → **IIS Management Console**.
+3. *(Nếu chơi cùng bạn bè qua mạng)* Cài **Radmin VPN**, tạo 1 phòng mạng và lấy IPv4 dạng `26.x.x.x` của máy host. *(Chơi 1 mình thì dùng `127.0.0.1`.)*
+
+### Bước 2: Tải source về máy
+```bash
+git clone https://github.com/Tuandzhehehehehe/gunny.git D:\gunny
+```
+*(Có thể đặt ở thư mục khác cũng được, miễn đường dẫn không có dấu tiếng Việt.)*
+
+### Bước 3: Chạy script cài đặt tự động `SetupNewPC.bat`
+1. Chuột phải vào **`SetupNewPC.bat`** → chọn **Run as administrator**.
+2. Nhập lần lượt theo hướng dẫn trên màn hình (nhấn `Enter` để dùng giá trị mặc định):
+   - **IP máy chủ:** tự nhận IP Radmin VPN nếu đang bật, hoặc `127.0.0.1`.
+   - **SQL Server Instance:** `.\SQLEXPRESS`
+   - **Tài khoản / mật khẩu SQL:** `sa` / `123123`
+3. Script sẽ **tự động làm hết toàn bộ**:
+   - Giải nén & Restore cả 3 database (`Db_Member`, `Db_Tank`, `Db_Tank41`) + cập nhật IP trong `Server_List`.
+   - Tự cập nhật IP, đường dẫn thư mục và chuỗi kết nối SQL vào toàn bộ file `.config` và `config.xml`.
+   - Tự tạo ứng dụng IIS `/request` trỏ vào `Tank.Request` và phân quyền ghi thư mục.
+   - Tự mở Windows Firewall cho 3 cổng `80`, `843`, `9200`.
+
+### Bước 4: Chạy Server & Vào game
+1. Nháy đúp **`StartServer.bat`** → chờ khoảng **30–60 giây** cho 4 cửa sổ server (`PolicyServer843`, `Center.Service`, `Fighting.Service`, `Road.Service`) khởi động xong.
+2. Mở trình duyệt kiểm tra nhanh: `http://<IP_MAY_CHU>/request/serverlist.ashx?rnd=123` → thấy `value="true" message="Success!"` là đã online.
+3. Chạy **`PlayGunny.bat`**, nhập IP máy chủ và đăng nhập (hoặc bấm **Đăng ký mới**):
+   - Tài khoản test có sẵn: `tuandz` / `123456` (VIP 12, full tài nguyên)
+   - Tài khoản Top 1 BXH: `duyquapro123vn` / `123456` (pass cấp 2: `123321`)
+   - Mọi tài khoản BXH cũ khác (Top 2 `thienan2022`, Top 3 `wattee4`...): mật khẩu `123456`.
+4. **Gửi cho bạn bè chơi chung:** Gửi duy nhất file **`GunnyLauncher_GuiBanBe.zip`**. Bạn bè giải nén ra, vào chung phòng **Radmin VPN**, mở `GunnyLauncher.exe` và nhập IP Radmin của máy host là chơi được ngay!
+
+---
+
+<details>
+<summary><b>Xem thêm: Hướng dẫn cài đặt thủ công từng bước (nếu không chạy SetupNewPC.bat)</b></summary>
 
 ### Bước 1: Cài đặt phần mềm nền tảng
 1. **Hệ điều hành:** Windows 10 / Windows 11 (64-bit).
@@ -152,6 +197,8 @@ Nếu máy mới có **IP khác `26.22.47.170`**, **đường dẫn khác `D:\gu
   1. Cài **Radmin VPN** và tham gia cùng phòng mạng với máy host.
   2. Gửi file **`GunnyLauncher_GuiBanBe.zip`**, giải nén ra 1 thư mục riêng (nhớ giữ nguyên 4 file nằm cạnh nhau: `GunnyLauncher.exe`, `c___lib.dll`, `runtime.dll`, `winfl.ocx`).
   3. Chạy **`GunnyLauncher.exe`**, nhập đúng IP Radmin VPN của máy host → đăng ký/đăng nhập là chơi được ngay.
+
+</details>
 
 ---
 
